@@ -1,7 +1,7 @@
 {
   "name": "autonomy",
   "version": "0.2.0",
-  "description": "Stop hook that sends Claude back to work when a reply ends by asking permission for a routine step. Toggle per session or globally with /autonomy.",
+  "description": "Sets how much Claude does without asking you first (off, lite, full, ultra), per session or for every session, with /autonomy.",
   "author": {
     "name": "ItzTas"
   }
