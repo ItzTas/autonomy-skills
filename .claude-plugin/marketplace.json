@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "autonomy",
+  "description": "Stop hook that sends Claude back to work when a reply ends by asking permission for a routine step. Toggle per session or globally with /autonomy.",
+  "owner": {
+    "name": "ItzTas"
+  },
+  "plugins": [
+    {
+      "name": "autonomy",
+      "description": "Stop hook that sends Claude back to work when a reply ends by asking permission for a routine step. Toggle per session or globally with /autonomy.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

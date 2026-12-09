@@ -1,0 +1,8 @@
+{
+  "name": "autonomy",
+  "version": "0.1.0",
+  "description": "Stop hook that sends Claude back to work when a reply ends by asking permission for a routine step. Toggle per session or globally with /autonomy.",
+  "author": {
+    "name": "ItzTas"
+  }
+}
