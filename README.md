@@ -21,7 +21,7 @@ The hook is on by default. A session's own setting wins over the global one and 
 ## Install
 
 ```
-/plugin marketplace add /home/talinux/Workspace/github.com/ItzTas/my-plugins/autonomy
+/plugin marketplace add ItzTas/autonomy-skills
 /plugin install autonomy@autonomy
 ```
 
